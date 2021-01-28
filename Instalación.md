@@ -1,4 +1,8 @@
 paquetes a instalar y para que sirve cada uno
 
 # ROS
-La versión inicial de este proyecto se trabajo en `ros-kinetic` para Ubuntu 16.04, la última versión esta actualizada para `ros-noetic` en Ubuntu 20.04. Las diferencias son mínimas, ya que la mayoria del código está escrito en C++ el cual es indiferente de la version de ROS asi como la de Ubuntu. En los _"branch"_ del repositorio se encuentra la versión correspondiente a cada distro, y con respecto a los paquetes necesarios estos simplemente deben llevar el nombre de la distro sobre la cual se trabaje; como ejemplo de tiene la base del proyecto ROS, el cual se instala de la siguiente manera desde la terminal de comandos de Ubuntu:
+Se tiene versión tanto como para `ros-kinetic` en Ubuntu 16.04 asi como para `ros-noetic` en Ubuntu 20.04. Las diferencias son mínimas, ya que la mayoria del código está escrito en C++ el cual es indiferente de la version de ROS asi como la de Ubuntu. 
+Los paquetes necesarios simplemente deben llevar el nombre de la distro sobre la cual se trabaje; como ejemplo se tiene la base del proyecto: ROS, el cual se instala según es indicado aquí:
+Nota: Se recomienda instalar la version full `ros-noetic-desktop-full`
+[Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
+[Noetic](http://wiki.ros.org/noetic/Installation/Ubuntu)
