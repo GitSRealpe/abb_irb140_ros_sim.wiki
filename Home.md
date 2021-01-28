@@ -3,7 +3,7 @@ Welcome to the abb_irb140_ros_sim wiki!
 
 ***
 ##### Table of Contents  
-[Headers](#headers)  
+[Headers](#Intro)  
 [Emphasis](#emphasis)  
 ...snip...    
 <a name="headers"/>
