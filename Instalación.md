@@ -1,0 +1,1 @@
+paquetes a instalar y para que sirve cada uno
