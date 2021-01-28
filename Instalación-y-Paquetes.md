@@ -17,3 +17,10 @@ ros-kinetic-moveit-visual-tools
 
 ## ROS-Industrial y driver ABB
 Este proyecto es creado entorno a el robot industrial de 6 ejes [IRB-140](https://new.abb.com/products/robotics/es/robots-industriales/irb-140), producto de ABB Robotics. Para su _control_ es necesario tener los paquetes que implmentan la comunicación con el controlador del robot, estos son `abb driver` y el paquete de `ros-industrial`.
+
+### ABB Driver
+
+Para `Kinetic`, instalar según la [página](http://wiki.ros.org/abb_driver), con el comando `apt-get install ros-kinetic-abb`
+Links
+https://github.com/ros-industrial/abb_driver
+http://wiki.ros.org/abb_driver
