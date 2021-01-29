@@ -20,7 +20,8 @@ Este proyecto es creado entorno a el robot industrial de 6 ejes [IRB-140](https:
 
 ### ABB Driver
 
-Para `Kinetic`, instalar según la [página](http://wiki.ros.org/abb_driver), con el comando `apt-get install ros-kinetic-abb`
+Para `Kinetic`, instalar según la [página](http://wiki.ros.org/abb_driver), con el comando `apt-get install ros-kinetic-abb`.
+Para Noetic
 Links
 https://github.com/ros-industrial/abb_driver
 http://wiki.ros.org/abb_driver
