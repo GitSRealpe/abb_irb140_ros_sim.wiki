@@ -77,7 +77,7 @@ Now the last step is downloading and *installing* the props or objects used in t
 
 With this you should have all that is needed for a correct simulation, to verify this, run Gazebo with the command `gazebo` in any terminal, and try to add the models you have *installed* to the world.
 ![](https://github.com/GitSRealpe/abb_irb140_ros_sim/blob/noetic/images/props.png)
-
+![](https://github.com/GitSRealpe/abb_irb140_ros_sim/blob/noetic/images/grip_intro.mp4)
 ## Pick Plugin
 
 # Motion planning
