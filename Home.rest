@@ -6,6 +6,11 @@ Each package contains different functionalities, some of them require the use of
 
 **Author:** Sebastian Realpe Rua, mainly for use in the National University of Colombia robotics lab: **LABSIR**.
 
+Internal crossreferences, like example_.
+
+
+
+
 +-------+----------+------+
 | Table Headings   | Here |
 +-------+----------+------+
@@ -20,3 +25,6 @@ Each package contains different functionalities, some of them require the use of
 | cells | * paragraphs    |
 | too   |                 |
 +-------+-----------------+
+
+.. _example:
+This is an example crossreference target.
