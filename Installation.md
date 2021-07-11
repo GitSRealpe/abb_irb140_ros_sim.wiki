@@ -48,8 +48,7 @@ Now the last step is downloading and *installing* the props or objects used in t
   - Save the changes to the file.
 
 With this you should have all that is needed for a correct simulation, to verify this, run Gazebo with the command `gazebo` in any terminal, and try to add the models you have *installed* to the world.
-![](images/props.png)
-
+![](https://github.com/GitSRealpe/abb_irb140_ros_sim/blob/noetic/images/props.png)
 # Bringup and simulation
 There are two options or environments to simulate the robot, RViz and Gazebo.
 ## RViz
