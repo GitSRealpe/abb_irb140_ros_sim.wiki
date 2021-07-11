@@ -49,7 +49,7 @@ cd ..
 catkin_make
 ```
 # Gazebo Sim
-The main Pick and Place simulation takes place in a [Gazebo sim](http://gazebosim.org/) world. It comes with the `ros-desktop-full` installation, but in case it isn't, it can be installed executing `sudo apt install gazebo11`
+The main Pick and Place simulation takes place in a [Gazebo sim](http://gazebosim.org/) world. It comes with the `ros-desktop-full` installation, but in case it doesn't, it can be installed executing `sudo apt install gazebo11`
 
 ## Gazebo joint mimic plugin
 The gripper design uses a parallel mechanism for the gripping action, so for a correct simulation in Gazebo a joint mimic plugin is needed, mostly because it enables an easy emulation of the joint mimic property native to ROS in the URDF description.
