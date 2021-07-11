@@ -20,7 +20,11 @@ This page will guide you trough the installation of the various components neede
 </tbody>
 </table>
 
-Firstly, you need ROS, follow the instructions in their official site [ros noetic installation](http://wiki.ros.org/noetic/Installation/Ubuntu). (`ros-desktop-full` is the recommended installation).
+# ROS (Robot operating System)
+It may be obvious but in case you are not familiar, this project works under the [ROS framework](https://www.ros.org/about-ros/), software specially designed for robotics implementation and integration, both in academic and industrial enviroments.
+
+So before you can do anything, you need ROS (Noetic distro), follow the instructions in their official site [ROS Noetic installation](http://wiki.ros.org/noetic/Installation/Ubuntu). (`ros-desktop-full` is the recommended installation).<br>
+After that, [configure a catkin workspace](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) and you are ready to continue.
 
 ## Required ROS packages
 The next are the required ROS packages for a proper execution of all the packages contained in this project. Just execute the command `sudo apt install <name_of_package>` and it will be automatically installed.
