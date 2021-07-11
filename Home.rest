@@ -25,6 +25,5 @@ Internal crossreferences, like example_.
 | cells | * paragraphs    |
 | too   |                 |
 +-------+-----------------+
-
 .. _example:
 This is an example crossreference target.
