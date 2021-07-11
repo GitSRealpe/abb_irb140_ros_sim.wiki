@@ -8,8 +8,15 @@ This page will guide you trough the installation of the various components neede
 </thead>
 <tbody>
   <tr>
-    <td>Cosa<br><ul><li><a href="#required-ros-packages">HTML Images</a></li></ul></td>
-  </tr>
+    <td><ul>
+      <li><a href="#required-ros-packages">Required ROS packages</a></li>
+      <li>Gazebo Sim stuff</li>
+        <ul>
+          <li><a href="#gazebo-joint-mimic-plugin">Joint mimic</a><br></li>
+          <li><a href="#apc-gazebo-props">YCMB Props</a><br></li>
+          <li><a href="#pick-plugin">Pick Plugin</a><br></li>
+        </ul>
+    </ul></td>
 </tbody>
 </table>
 
