@@ -48,7 +48,7 @@ git clone -b noetic https://github.com/GitSRealpe/abb_irb140_ros_sim.git
 cd ..
 catkin_make
 ```
-#Gazebo Sim
+# Gazebo Sim
 The main Pick and Place simulation takes place in a [Gazebo sim](http://gazebosim.org/) world. It comes with the `ros-desktop-full` installation, but in case it isn't, it can be installed executing `sudo apt install gazebo11`
 
 ## Gazebo joint mimic plugin
@@ -78,6 +78,7 @@ Now the last step is downloading and *installing* the props or objects used in t
 With this you should have all that is needed for a correct simulation, to verify this, run Gazebo with the command `gazebo` in any terminal, and try to add the models you have *installed* to the world.
 ![](https://github.com/GitSRealpe/abb_irb140_ros_sim/blob/noetic/images/props.png)
 
+## Pick Plugin
 
 # Motion planning
 
