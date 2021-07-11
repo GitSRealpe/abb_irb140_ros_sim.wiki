@@ -1,4 +1,4 @@
-This page will guide you trough the installation of the various components needed to a correct execution of all the functionalities that the packages of this repository can offer. Some of this are other packages from the ROS community, which have their own installation instruction, as some others are of our own, like the gazebo_pick_plugin and the gazebo_props.
+This page will guide you trough the installation of the various components needed for a correct execution of all the functionalities that the packages of this repository can offer. Some of this are other packages from the ROS community, which have their own installation instructions, as some others are of our own, like the `gazebo_pick_plugin`.
 
 <table>
 <thead>
@@ -21,7 +21,7 @@ This page will guide you trough the installation of the various components neede
 </table>
 
 # ROS (Robot operating System)
-It may be obvious but in case you are not familiar, this project works under the [ROS framework](https://www.ros.org/about-ros/), software specially designed for robotics implementation and integration, both in academic and industrial enviroments.
+It may be obvious but in case you are not familiar, this project works under the [ROS framework](https://www.ros.org/about-ros/), software specially designed for robotics implementation and integration, both in academic and industrial environments.
 
 So before you can do anything, you need ROS (Noetic distro), follow the instructions in their official site [ROS Noetic installation](http://wiki.ros.org/noetic/Installation/Ubuntu). (`ros-desktop-full` is the recommended installation).<br>
 After that, [configure a catkin workspace](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) and you are ready to continue.
@@ -49,7 +49,7 @@ cd ..
 catkin_make
 ```
 # Gazebo Sim
-The main Pick and Place simulation takes place in a [Gazebo sim](http://gazebosim.org/) world. It comes with the `ros-desktop-full` installation, but in case it doesn't, it can be installed executing `sudo apt install gazebo11`
+The main Pick and Place simulation takes place in a [Gazebo sim](http://gazebosim.org/) world. It comes with the `ros-desktop-full` installation, but in case it doesn't, it can be installed executing `sudo apt install gazebo11` in a terminal.
 
 ## Gazebo joint mimic plugin
 The gripper design uses a parallel mechanism for the gripping action, so for a correct simulation in Gazebo a joint mimic plugin is needed, mostly because it enables an easy emulation of the joint mimic property native to ROS in the URDF description.
