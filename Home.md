@@ -12,7 +12,7 @@ Internal crossreferences, like example_.
 
 
 +-------+----------+------+
-| Table Headings   | Here |
+| Indice para ca   | Here |
 +-------+----------+------+
 | Sub   | Headings | Too  |
 +=======+==========+======+
