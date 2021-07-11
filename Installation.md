@@ -2,12 +2,18 @@ Firstly, you need ROS, follow the instructions in their official site [ros noeti
 
 [create an anchor](#required-ROS-packages)
 
-Internal crossreferences, like example_.
-
-.. _example:
-
-This is an example crossreference target.
-
+<table>
+<thead>
+  <tr>
+    <th>Indice</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cosa<br><ul><li><a href="required-ros-packages">HTML Images</a></li></ul><br></td>
+  </tr>
+</tbody>
+</table>
 
 ## Required ROS packages
 The next are the required ROS packages for a proper execution of all the packages contained in this project. Just execute the command `sudo apt install <name_of_package>` and it will be automatically installed.
