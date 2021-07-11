@@ -1,5 +1,7 @@
 Firstly, you need ROS, follow the instructions in their official site [ros noetic installation](http://wiki.ros.org/noetic/Installation/Ubuntu). (`ros-desktop-full` is the recommended installation).
 
+[create an anchor](#required-ROS-packages)
+
 ## Required ROS packages
 The next are the required ROS packages for a proper execution of all the packages contained in this project. Just execute the command `sudo apt install <name_of_package>` and it will be automatically installed.
 ```
