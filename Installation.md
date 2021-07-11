@@ -10,7 +10,7 @@ This page will guide you trough the installation of the various components neede
   <tr>
     <td><ul>
       <li><a href="#required-ros-packages">Required ROS packages</a></li>
-      <li>Gazebo Sim stuff</li>
+      <li><a href="#gazebo-sim">Gazebo Sim stuff</a></li>
         <ul>
           <li><a href="#gazebo-joint-mimic-plugin">Joint mimic</a><br></li>
           <li><a href="#apc-gazebo-props">YCMB Props</a><br></li>
@@ -48,6 +48,8 @@ git clone -b noetic https://github.com/GitSRealpe/abb_irb140_ros_sim.git
 cd ..
 catkin_make
 ```
+#Gazebo Sim
+The main Pick and Place simulation takes place in a [Gazebo sim](http://gazebosim.org/) world. It comes with the `ros-desktop-full` installation, but in case it isn't, it can be installed executing `sudo apt install gazebo11`
 
 ## Gazebo joint mimic plugin
 The gripper design uses a parallel mechanism for the gripping action, so for a correct simulation in Gazebo a joint mimic plugin is needed, mostly because it enables an easy emulation of the joint mimic property native to ROS in the URDF description.
