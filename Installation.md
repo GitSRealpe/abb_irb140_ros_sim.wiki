@@ -10,7 +10,7 @@ Firstly, you need ROS, follow the instructions in their official site [ros noeti
 </thead>
 <tbody>
   <tr>
-    <td>Cosa<br><ul><li><a href="#required-ros-packages">HTML Images</a></li></ul><br></td>
+    <td>Cosa<br><ul><li><a href="#required-ros-packages">HTML Images</a></li></ul></td>
   </tr>
 </tbody>
 </table>
