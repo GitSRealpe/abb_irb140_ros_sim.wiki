@@ -1,11 +1,9 @@
-Firstly, you need ROS, follow the instructions in their official site [ros noetic installation](http://wiki.ros.org/noetic/Installation/Ubuntu). (`ros-desktop-full` is the recommended installation).
-
-[create an anchor](#required-ROS-packages)
+This page will guide you trough the installation of the various components needed to a correct execution of all the functionalities that the packages of this repository can offer. Some of this are other packages from the ROS community, which have their own installation instruction, as some others are of our own, like the gazebo_pick_plugin and the gazebo_props.
 
 <table>
 <thead>
   <tr>
-    <th>Indice</th>
+    <th>Index</th>
   </tr>
 </thead>
 <tbody>
@@ -14,6 +12,8 @@ Firstly, you need ROS, follow the instructions in their official site [ros noeti
   </tr>
 </tbody>
 </table>
+
+Firstly, you need ROS, follow the instructions in their official site [ros noetic installation](http://wiki.ros.org/noetic/Installation/Ubuntu). (`ros-desktop-full` is the recommended installation).
 
 ## Required ROS packages
 The next are the required ROS packages for a proper execution of all the packages contained in this project. Just execute the command `sudo apt install <name_of_package>` and it will be automatically installed.
