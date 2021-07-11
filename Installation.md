@@ -54,6 +54,8 @@ The main Pick and Place simulation takes place in a [Gazebo sim](http://gazebosi
 ## Gazebo joint mimic plugin
 The gripper design uses a parallel mechanism for the gripping action, so for a correct simulation in Gazebo a joint mimic plugin is needed, mostly because it enables an easy emulation of the joint mimic property native to ROS in the URDF description.
 
+<p align="center"><img src="https://github.com/GitSRealpe/abb_irb140_ros_sim/blob/noetic/images/grip_intro.gif"></p>
+
 Currently this is the plugin used [roboticsgroup_upatras_gazebo_plugins](https://github.com/roboticsgroup/roboticsgroup_upatras_gazebo_plugins), it can be installed cloning the repo plugin in your catkin workspace with the folllowing command lines:
 ```
 cd ~/catkin_ws/src/
@@ -76,7 +78,7 @@ Now the last step is downloading and *installing* the props or objects used in t
   - Save the changes to the file.
 
 With this you should have all that is needed for a correct simulation, to verify this, run Gazebo with the command `gazebo` in any terminal, and try to add the models you have *installed* to the world.
-![](https://github.com/GitSRealpe/abb_irb140_ros_sim/blob/noetic/images/props.png)
+<p align="center"><img src="https://github.com/GitSRealpe/abb_irb140_ros_sim/blob/noetic/images/props.png"></p>
 
 ## Pick Plugin
 
