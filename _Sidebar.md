@@ -12,4 +12,5 @@
  </li>
 </ul>
 
-![logo_unal](https://github.com/GitSRealpe/abb_irb140_ros_sim/blob/noetic/images/unal.png)
+![logo_unal](https://github.com/GitSRealpe/abb_irb140_ros_sim/blob/noetic/images/unal.png)<br>
+![logo_labsir](https://github.com/GitSRealpe/abb_irb140_ros_sim/blob/noetic/images/labsir.jpeg)
