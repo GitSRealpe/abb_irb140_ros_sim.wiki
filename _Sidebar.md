@@ -12,6 +12,6 @@
  </li>
 </ul>
 
-Made in: National University of Colombia
+Made in:
 <p align="center"><img src="https://github.com/GitSRealpe/abb_irb140_ros_sim/blob/noetic/images/unal.png"></p>
-<p align="center"><img src="https://github.com/GitSRealpe/abb_irb140_ros_sim/blob/noetic/images/labsir.jpeg"></p>
+<p align="center"><img width="75%" src="https://github.com/GitSRealpe/abb_irb140_ros_sim/blob/noetic/images/labsir.jpeg"></p>
