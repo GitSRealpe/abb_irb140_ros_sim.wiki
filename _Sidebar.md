@@ -5,7 +5,7 @@
         <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/1.-Installation#gazebo-sim">Gazebo Sim stuff</a></li>
         <ul>
           <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/1.-Installation#gazebo-joint-mimic-plugin">Joint mimic</a><br></li>
-          <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/1.-Installation#apc-gazebo-props">YCMB Props</a><br></li>
+          <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/1.-Installation#apc-gazebo-props">YCB Props</a><br></li>
           <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/1.-Installation#pick-plugin">Pick Plugin</a><br></li>
         </ul>
     </ul>
@@ -13,7 +13,37 @@
  <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/2.-Bringups-and-simulation">Bringup and simulation</a>
   <ul>
    <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/2.-Bringups-and-simulation#rviz">RViz</a></li>
+   <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/2.-Bringups-and-simulation#gazebo">Gazebo</a></li>
   </ul> 
+ </li>
+ <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/3.-Moveit-config-package">Moveit config package</a>
+  <ul>
+    <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/3.-Moveit-config-package#moveit-setup-assistant">Moveit Setup Assistant</a>
+    <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/3.-Moveit-config-package#self-collisions">Self_collisions</a>
+    <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/3.-Moveit-config-package#planning-groups">Planing Groups</a>
+    <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/3.-Moveit-config-package#robot-poses">Robot Poses</a>
+    <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/3.-Moveit-config-package#ros-controllers">ROS Controllers</a>
+    <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/3.-Moveit-config-package#configuration-files">Configuration Files</a>
+  </ul>
+ </li>
+ <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/4.-Moveit-demos">Moveit! demos</a>
+  <ul>
+   <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/4.-Moveit-demos#rviz-moveit-demo">RViz Moveit demo</a></li>
+   <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/4.-Moveit-demos#gazebo-sim-moveit-demo">Gazebo sim Moveit demo</a></li>
+  </ul>
+ </li>
+ <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/5.-Moveit-API">Moveit API</a>
+  <ul>
+   <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/5.-Moveit-API#robot-commander">Robot Commander</a>
+    <ul>
+     <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/5.-Moveit-API#joint-commander">Joint Commander</a></li>
+     <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/5.-Moveit-API#pose-commander">Pose Commander</a></li>
+     <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/5.-Moveit-API#path-commander">Path Commander</a></li>
+    </ul>
+   </li>
+   <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/5.-Moveit-API#using-rqt-to-publish-to-robot_commander-topics">Using rqt to publish to robot_commander topics</a></li>
+   <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/5.-Moveit-API#using-python-to-publish-to-robot_commander-topics">Using Python to publish to robot_commander topics</a></li>
+  </ul>
  </li>
 </ul>
 
