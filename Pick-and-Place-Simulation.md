@@ -1,1 +1,0 @@
-el launch y la simulacion en si, como ejecutarla y que hace el python
