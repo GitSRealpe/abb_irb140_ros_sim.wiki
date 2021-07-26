@@ -45,6 +45,18 @@
    <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/5.-Moveit-API#using-python-to-publish-to-robot_commander-topics">Using Python to publish to robot_commander topics</a></li>
   </ul>
  </li>
+ <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/6.-Pick-and-Place-Demo">Pick and Place demo</a>
+  <ul>
+   <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/6.-Pick-and-Place-Demo#start-the-simulation">Start the simulation</a></li>
+   <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/6.-Pick-and-Place-Demo#run-the-pick-routine-script">Run the pick routine</a></li>
+  </ul>
+ </li>
+ <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/7.-Deployment-in-a-real-Robot">Deployment in a real robot</a>
+ <ul>
+  <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/7.-Deployment-in-a-real-Robot#connecting-with-ros-to-the-robot">Connecting with ROS to the controller</a></li>
+  <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/7.-Deployment-in-a-real-Robot#using-moveit-with-the-real-robot">Using Moveit with a real robot</a></li>
+ </ul>
+</li>
 </ul>
 
 Made in:
