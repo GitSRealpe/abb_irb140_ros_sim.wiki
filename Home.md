@@ -67,8 +67,4 @@ Please follow each section to understand the installation and use of each of its
 </li>
 </ul>
 
-Made in:
-<p align="center"><img src="https://github.com/GitSRealpe/abb_irb140_ros_sim/blob/noetic/images/unal.png"></p>
-<p align="center"><img width="75%" src="https://github.com/GitSRealpe/abb_irb140_ros_sim/blob/noetic/images/labsir.jpeg"></p>
-
 **Author:** Sebastian Realpe Rua, mainly for use in the National University of Colombia robotics lab: **LABSIR**.
