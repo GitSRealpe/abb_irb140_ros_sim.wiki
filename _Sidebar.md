@@ -6,7 +6,6 @@
         <ul>
           <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/1.-Installation#gazebo-joint-mimic-plugin">Joint mimic</a><br></li>
           <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/1.-Installation#ycb-gazebo-props">YCB Props</a><br></li>
-          <li><a href="https://github.com/GitSRealpe/abb_irb140_ros_sim/wiki/1.-Installation#pick-plugin">Pick Plugin</a><br></li>
         </ul>
     </ul>
  </li>
